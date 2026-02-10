@@ -3,7 +3,7 @@
 ## Overview
 
 This project implements the two MIP formulations from the paper ["A Mixed-Integer Conic Program for the Moving-Target Traveling Salesman Problem based on a Graph of Convex Sets"
-by Allen George Philip et al. (2023).](https://rap-lab.github.io/documents/publications/2024_IROS_MTTSP_MICP_Allen_cam.pdf) for solving the problem using Python and Gurobi.
+by Allen George Philip et al. (2024).](https://rap-lab.github.io/documents/publications/2024_IROS_MTTSP_MICP_Allen_cam.pdf) for solving the problem using Python and Gurobi.
 
 ## Requirements
 
